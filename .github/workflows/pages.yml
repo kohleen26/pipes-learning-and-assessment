@@ -23,6 +23,7 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      # A fresh push creates one Pages artifact for this run. Avoid rerunning the upload job within the same run after an artifact has already been created.
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
